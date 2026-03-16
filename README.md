@@ -55,14 +55,6 @@ docker run --rm -p 8080:80 ariadne:local
 
 Открыть: `http://localhost:8080`
 
-## Обновление проекта на GitHub
-
-```bash
-git add .
-git commit -m "Описание изменений"
-git push
-```
-
 ## Публикация Docker-образа (GHCR)
 
 После авторизации в GHCR:
