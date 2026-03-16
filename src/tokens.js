@@ -1,0 +1,197 @@
+/**
+ * Ariadne design tokens
+ * Single source of truth for all colours, spacing, and base styles.
+ */
+
+export const COLOR = {
+  // Background hierarchy
+  bg:      '#080d12',
+  bgSide:  '#0b1017',
+  panel:   '#0e1720',
+  panel2:  '#131f2b',
+  panel3:  '#192636',
+
+  // Borders
+  border:  '#1b2e42',
+  border2: '#264460',
+  borderHover: '#3a6078',
+
+  // Blue-steel gradient scale
+  g0:      '#1a3350',
+  g1:      '#2c5574',
+  g2:      '#4682a8',
+  g3:      '#68aed2',
+  g4:      '#9ccce8',
+  g5:      '#d4edf9',
+
+  // Accent — electric teal
+  accent:  '#36c9b0',
+  accentDim: '#1d7063',
+  accentBg: 'rgba(54, 201, 176, 0.08)',
+
+  // Text
+  dim:     '#6485a0',
+  text:    '#bfdbee',
+  subtle:  '#3f607a',
+
+  // Status
+  ok:     '#36c974',
+  warn:   '#e8b64a',
+  err:    '#e85050',
+
+  // Typography
+  mono: "'JetBrains Mono', 'Fira Code', 'IBM Plex Mono', monospace",
+  ui:   "'DM Sans', 'Outfit', system-ui, sans-serif",
+}
+
+export const EASE = {
+  fast:   'all .12s cubic-bezier(.4,0,.2,1)',
+  std:    'all .2s cubic-bezier(.4,0,.2,1)',
+  spring: 'all .28s cubic-bezier(.34,1.56,.64,1)',
+}
+
+export const BASE = {
+  ta: {
+    width: '100%',
+    minHeight: 180,
+    background: COLOR.panel,
+    border: `1px solid ${COLOR.border}`,
+    borderRadius: 10,
+    color: COLOR.text,
+    fontFamily: COLOR.mono,
+    fontSize: 14,
+    padding: '12px 14px',
+    resize: 'vertical',
+    outline: 'none',
+    lineHeight: 1.75,
+    boxSizing: 'border-box',
+    transition: EASE.fast,
+    letterSpacing: '0.01em',
+  },
+  label: {
+    fontSize: 10,
+    letterSpacing: '0.12em',
+    color: COLOR.g2,
+    textTransform: 'uppercase',
+    fontFamily: COLOR.ui,
+    fontWeight: 700,
+  },
+  btn: {
+    background: COLOR.panel2,
+    border: `1px solid ${COLOR.border2}`,
+    borderRadius: 8,
+    color: COLOR.g4,
+    cursor: 'pointer',
+    fontSize: 12,
+    letterSpacing: '0.05em',
+    padding: '7px 14px',
+    fontFamily: COLOR.ui,
+    fontWeight: 600,
+    transition: EASE.fast,
+    whiteSpace: 'nowrap',
+  },
+  btnAccent: {
+    background: 'rgba(54, 201, 176, 0.10)',
+    border: `1px solid #1d7063`,
+    borderRadius: 8,
+    color: '#36c9b0',
+    cursor: 'pointer',
+    fontSize: 12,
+    letterSpacing: '0.05em',
+    padding: '7px 14px',
+    fontFamily: COLOR.ui,
+    fontWeight: 600,
+    transition: EASE.fast,
+    whiteSpace: 'nowrap',
+  },
+  modeBtn: {
+    border: '1px solid',
+    borderRadius: 8,
+    cursor: 'pointer',
+    fontSize: 11,
+    letterSpacing: '0.06em',
+    padding: '6px 12px',
+    fontFamily: COLOR.ui,
+    fontWeight: 600,
+    transition: EASE.fast,
+  },
+  iconBtn: {
+    background: COLOR.panel2,
+    border: `1px solid ${COLOR.border}`,
+    borderRadius: 8,
+    color: COLOR.g3,
+    cursor: 'pointer',
+    fontSize: 16,
+    padding: '6px 11px',
+    fontFamily: COLOR.ui,
+    transition: EASE.fast,
+    lineHeight: 1,
+  },
+  numInput: {
+    background: COLOR.panel,
+    border: `1px solid ${COLOR.border2}`,
+    borderRadius: 8,
+    color: COLOR.text,
+    textAlign: 'center',
+    fontFamily: COLOR.mono,
+    fontSize: 15,
+    padding: '7px 10px',
+    outline: 'none',
+    transition: EASE.fast,
+  },
+  select: {
+    background: COLOR.panel,
+    border: `1px solid ${COLOR.border2}`,
+    borderRadius: 8,
+    color: COLOR.text,
+    fontFamily: COLOR.ui,
+    fontSize: 12,
+    padding: '6px 10px',
+    outline: 'none',
+    cursor: 'pointer',
+    transition: EASE.fast,
+  },
+  row: {
+    display: 'flex',
+    gap: 10,
+    alignItems: 'flex-start',
+    padding: '8px 12px',
+    background: COLOR.panel,
+    borderRadius: 8,
+    border: `1px solid ${COLOR.border}`,
+  },
+  badge: {
+    padding: '3px 10px',
+    borderRadius: 999,
+    border: `1px solid ${COLOR.g1}`,
+    color: COLOR.g4,
+    fontSize: 11,
+    letterSpacing: '0.06em',
+    background: COLOR.panel2,
+    fontFamily: COLOR.ui,
+    fontWeight: 600,
+  },
+  drop: {
+    border: `1.5px dashed ${COLOR.border2}`,
+    borderRadius: 10,
+    minHeight: 100,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    cursor: 'pointer',
+    background: COLOR.panel,
+    transition: EASE.std,
+    flexDirection: 'column',
+    gap: 6,
+  },
+  infoGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 },
+  infoCell: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    padding: '5px 10px',
+    background: 'rgba(6,14,22,.6)',
+    borderRadius: 6,
+    border: `1px solid ${COLOR.border}`,
+    fontSize: 12,
+  },
+}

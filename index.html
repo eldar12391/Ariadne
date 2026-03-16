@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⊗</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ariadne — modular ARG & CTF toolkit. Ciphers, encoding, steganography, and analysis tools." />
+    <title>Ariadne — ARG Toolkit</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      html, body, #root {
+        height: 100%;
+        width: 100%;
+        background: #080d12;
+        overflow: hidden;
+      }
+
+      /* Scrollbar styling */
+      ::-webkit-scrollbar { width: 5px; height: 5px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #1b2e42; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #264460; }
+
+      /* Focus rings */
+      *:focus-visible { outline: 1.5px solid rgba(54,201,176,0.5); outline-offset: 2px; }
+
+      /* Input/select resets */
+      input, textarea, select { color-scheme: dark; }
+
+      /* Textarea focus */
+      textarea:focus {
+        border-color: #264460 !important;
+        box-shadow: 0 0 0 2px rgba(54,201,176,0.06);
+      }
+
+      /* Hover effects for buttons */
+      button:hover { opacity: 0.88; }
+      button:active { opacity: 0.72; transform: scale(0.98); }
+
+      /* Details/summary */
+      details > summary { list-style: none; }
+      details > summary::-webkit-details-marker { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
